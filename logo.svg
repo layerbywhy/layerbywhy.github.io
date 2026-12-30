@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<title>Layer By Why</title>
+<rect width="1024" height="1024" fill="#0A0B0D"/>
+<path fill="#FBF7EF" d="M512.0 512.0 L845.4 319.5 L512.0 127.0 L178.6 319.5Z"/>
+<path fill="#D3CCBF" d="M512.0 512.0 L178.6 319.5 L178.6 704.5 L512.0 897.0Z"/>
+<path fill="#8F897E" d="M512.0 512.0 L512.0 897.0 L845.4 704.5 L845.4 319.5Z"/>
+<path fill="#0A0B0D" d="M512.0 512.0 L716.4 394.0 L512.0 276.0 L307.6 394.0Z"/>
+<path fill="#0A0B0D" d="M512.0 512.0 L307.6 394.0 L307.6 630.0 L512.0 748.0Z"/>
+<path fill="#0A0B0D" d="M512.0 512.0 L512.0 748.0 L716.4 630.0 L716.4 394.0Z"/>
+<path fill="#FF9159" d="M512.0 512.0 L685.2 412.0 L512.0 312.0 L338.8 412.0Z"/>
+<path fill="#FF6A2B" d="M512.0 512.0 L338.8 412.0 L338.8 612.0 L512.0 712.0Z"/>
+<path fill="#C9460F" d="M512.0 512.0 L512.0 712.0 L685.2 612.0 L685.2 412.0Z"/>
+<path d="M512 512L875.7 302.0" stroke="#0A0B0D" stroke-width="40"/>
+<path d="M512 512L148.3 302.0" stroke="#0A0B0D" stroke-width="40"/>
+<path d="M512 512L512.0 932.0" stroke="#0A0B0D" stroke-width="40"/>
+</svg>
